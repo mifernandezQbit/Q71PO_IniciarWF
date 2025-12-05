@@ -1,0 +1,13 @@
+{
+    "success": true,
+    "data": {
+        "nombreProceso": "PRUEBA",
+        "versionProceso": 1,
+        "instanciaProceso": 1,
+        "wfIniciado": "1",
+        "avisoSinWf": "0"
+    },
+    "rowset": null,
+    "errorJde": false,
+    "errorsList": null
+}
